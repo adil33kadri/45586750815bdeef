@@ -1,0 +1,291 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.01,0:00:07.22,Default,,0,0,0,,-[theme music plays]\N-[bird chirps]
+Dialogue: 0,0:00:07.30,0:00:08.26,Default,,0,0,0,,[chomps]
+Dialogue: 0,0:00:08.34,0:00:09.34,Default,,0,0,0,,[burps]
+Dialogue: 0,0:00:10.84,0:00:11.84,Default,,0,0,0,,[sniffs]
+Dialogue: 0,0:00:12.84,0:00:14.38,Default,,0,0,0,,-[glass breaks]\N-[Max shrieks]
+Dialogue: 0,0:00:14.46,0:00:16.59,Default,,0,0,0,,-[grunts, panicked breathing]\N-Go, go, go, go, go! Agh!
+Dialogue: 0,0:00:19.13,0:00:21.13,Default,,0,0,0,,See? Everything worked out.
+Dialogue: 0,0:00:22.67,0:00:24.05,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:00:24.13,0:00:26.92,Default,,0,0,0,,Aw. I wanna be a ladder.
+Dialogue: 0,0:00:28.96,0:00:29.96,Default,,0,0,0,,[burps]
+Dialogue: 0,0:00:37.34,0:00:38.42,Default,,0,0,0,,[whistle blowing]
+Dialogue: 0,0:00:38.51,0:00:42.18,Default,,0,0,0,,Look at you! You all have baby legs!
+Dialogue: 0,0:00:42.26,0:00:45.05,Default,,0,0,0,,But you're not babies, are you?
+Dialogue: 0,0:00:46.26,0:00:50.18,Default,,0,0,0,,That's why Doctor Squats is prescribing\Nthe only medicine she recognizes…
+Dialogue: 0,0:00:50.26,0:00:51.59,Default,,0,0,0,,squats!
+Dialogue: 0,0:00:51.67,0:00:56.17,Default,,0,0,0,,Squats transform your legs, your glutes,\Nand your life!
+Dialogue: 0,0:00:56.26,0:00:57.64,Default,,0,0,0,,They're squat-tastic.
+Dialogue: 0,0:00:57.71,0:01:00.67,Default,,0,0,0,,So, today we begin with squat frogs.
+Dialogue: 0,0:01:00.76,0:01:04.59,Default,,0,0,0,,Live. Laugh. Squat!
+Dialogue: 0,0:01:04.67,0:01:05.55,Default,,0,0,0,,[cheers]
+Dialogue: 0,0:01:05.63,0:01:07.96,Default,,0,0,0,,[strains]
+Dialogue: 0,0:01:08.05,0:01:09.55,Default,,0,0,0,,[grunts, groans]
+Dialogue: 0,0:01:09.63,0:01:11.09,Default,,0,0,0,,More squat frogs?
+Dialogue: 0,0:01:11.17,0:01:12.96,Default,,0,0,0,,Yeah, I know. Frogs suck.
+Dialogue: 0,0:01:13.05,0:01:15.63,Default,,0,0,0,,Squats won't "transform our lives."
+Dialogue: 0,0:01:15.71,0:01:16.71,Default,,0,0,0,,They won't?
+Dialogue: 0,0:01:16.80,0:01:19.93,Default,,0,0,0,,No, that's why gym class\Nis such a waste of time.
+Dialogue: 0,0:01:20.01,0:01:22.09,Default,,0,0,0,,Squats have zero value in everyday life.
+Dialogue: 0,0:01:22.42,0:01:25.46,Default,,0,0,0,,Will squats help me microwave\Nmy mac and cheese faster?
+Dialogue: 0,0:01:25.55,0:01:29.38,Default,,0,0,0,,Will squats restore the internet when my\NWi-Fi crashes? No!
+Dialogue: 0,0:01:29.46,0:01:32.42,Default,,0,0,0,,There will never be\Na real world situation
+Dialogue: 0,0:01:32.51,0:01:36.22,Default,,0,0,0,,where one would need to perform\Na squat frog.
+Dialogue: 0,0:01:36.30,0:01:37.51,Default,,0,0,0,,[heavy stomping]
+Dialogue: 0,0:01:37.59,0:01:41.47,Default,,0,0,0,,You! You want a real world situation\Nfor squat frogs, do ya?!
+Dialogue: 0,0:01:41.55,0:01:43.55,Default,,0,0,0,,Do ten squat frogs!
+Dialogue: 0,0:01:43.63,0:01:45.30,Default,,0,0,0,,Oh, I can't.
+Dialogue: 0,0:01:45.38,0:01:49.01,Default,,0,0,0,,My doctor says I'm actually\Nfrog intolerant.
+Dialogue: 0,0:01:49.09,0:01:52.38,Default,,0,0,0,,Just thinking about frogs, and I'll bloat\Nlike a blimp. [chuckles]
+Dialogue: 0,0:01:52.46,0:01:55.04,Default,,0,0,0,,Uh-oh, I thought about them.\NI should go home.
+Dialogue: 0,0:01:55.13,0:01:58.80,Default,,0,0,0,,Uh-huh. The only prescription you need\Nfor your condition is…
+Dialogue: 0,0:01:58.88,0:02:00.05,Default,,0,0,0,,[winces]
+Dialogue: 0,0:02:00.13,0:02:01.67,Default,,0,0,0,,Squat frogs!
+Dialogue: 0,0:02:01.76,0:02:04.22,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:02:04.30,0:02:05.84,Default,,0,0,0,,[whispers inaudibly]
+Dialogue: 0,0:02:05.92,0:02:07.96,Default,,0,0,0,,[groans, blows whistle]
+Dialogue: 0,0:02:08.05,0:02:10.59,Default,,0,0,0,,Okay, everyone.
+Dialogue: 0,0:02:10.67,0:02:15.38,Default,,0,0,0,,It's come to Doctor Squats' attention\Nthat today is blood drive day.
+Dialogue: 0,0:02:15.46,0:02:19.29,Default,,0,0,0,,Whoever wants to donate blood can be\Nexcused from gym class.
+Dialogue: 0,0:02:19.51,0:02:21.84,Default,,0,0,0,,[gasps] Excused from gym class?
+Dialogue: 0,0:02:21.92,0:02:24.00,Default,,0,0,0,,So, you have to choose.
+Dialogue: 0,0:02:24.09,0:02:27.13,Default,,0,0,0,,Stay here and master\Na squat-tastic life skill,
+Dialogue: 0,0:02:27.21,0:02:29.46,Default,,0,0,0,,or you can be a hero.
+Dialogue: 0,0:02:29.55,0:02:31.51,Default,,0,0,0,,I know what I'd choose.
+Dialogue: 0,0:02:31.59,0:02:33.63,Default,,0,0,0,,[panting]
+Dialogue: 0,0:02:39.51,0:02:41.26,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:02:43.01,0:02:44.72,Default,,0,0,0,,-How'd it go?\N-Great!
+Dialogue: 0,0:02:44.80,0:02:46.68,Default,,0,0,0,,First, I got to lie down in a recliner.
+Dialogue: 0,0:02:46.76,0:02:48.84,Default,,0,0,0,,Then the nurse complimented me\Non my large veins,
+Dialogue: 0,0:02:48.92,0:02:50.30,Default,,0,0,0,,which no one ever notices.
+Dialogue: 0,0:02:50.38,0:02:52.46,Default,,0,0,0,,I took an instant nap,\Nwhich they called fainting,
+Dialogue: 0,0:02:52.55,0:02:53.51,Default,,0,0,0,,and then I got a cookie.
+Dialogue: 0,0:02:53.59,0:02:55.26,Default,,0,0,0,,That is incredible!
+Dialogue: 0,0:02:55.34,0:02:58.42,Default,,0,0,0,,Yeah, way better than useless squat frogs.
+Dialogue: 0,0:02:58.51,0:03:00.09,Default,,0,0,0,,Take that gym class!
+Dialogue: 0,0:03:00.17,0:03:01.59,Default,,0,0,0,,But gym class is every day.
+Dialogue: 0,0:03:01.67,0:03:03.42,Default,,0,0,0,,Then I know what I have to do.
+Dialogue: 0,0:03:05.46,0:03:06.96,Default,,0,0,0,,[montage music]
+Dialogue: 0,0:03:08.59,0:03:09.55,Default,,0,0,0,,[winces]
+Dialogue: 0,0:03:11.34,0:03:14.59,Default,,0,0,0,,[muzak playing]
+Dialogue: 0,0:03:14.67,0:03:16.55,Default,,0,0,0,,[montage music resumes]
+Dialogue: 0,0:03:20.76,0:03:22.76,Default,,0,0,0,,[straining, panting]
+Dialogue: 0,0:03:35.13,0:03:37.59,Default,,0,0,0,,Sorry I'm late for ice cream o'clock,
+Dialogue: 0,0:03:37.67,0:03:39.46,Default,,0,0,0,,but dibs on the cherry.
+Dialogue: 0,0:03:40.59,0:03:42.92,Default,,0,0,0,,Sorry, mister.\NIce cream o'clock is a private thing
+Dialogue: 0,0:03:43.01,0:03:45.26,Default,,0,0,0,,for me and the two chumps\NI hustle for free ice cream.
+Dialogue: 0,0:03:45.34,0:03:48.59,Default,,0,0,0,,But it's me… [coughing]
+Dialogue: 0,0:03:48.67,0:03:51.25,Default,,0,0,0,,But it's me, James, one of the chumps.
+Dialogue: 0,0:03:51.34,0:03:55.22,Default,,0,0,0,,[gasps] James!\NIs it really you?
+Dialogue: 0,0:03:56.05,0:03:57.34,Default,,0,0,0,,[Max] Hmm…
+Dialogue: 0,0:03:58.59,0:03:59.97,Default,,0,0,0,,James?
+Dialogue: 0,0:04:03.46,0:04:05.13,Default,,0,0,0,,It is you!
+Dialogue: 0,0:04:05.21,0:04:06.79,Default,,0,0,0,,What did you do?
+Dialogue: 0,0:04:06.88,0:04:09.59,Default,,0,0,0,,We're supposed to grow old together!
+Dialogue: 0,0:04:09.67,0:04:13.25,Default,,0,0,0,,I've been donating blood every day\Nthis past week to get out of P.E.
+Dialogue: 0,0:04:13.34,0:04:15.80,Default,,0,0,0,,But you're like a deflated balloon!
+Dialogue: 0,0:04:15.88,0:04:18.01,Default,,0,0,0,,Wait, do balloons bleed?
+Dialogue: 0,0:04:18.09,0:04:21.92,Default,,0,0,0,,That will be seventy-five dollars.
+Dialogue: 0,0:04:23.26,0:04:26.05,Default,,0,0,0,,[clears throat] Can we get three spoons?
+Dialogue: 0,0:04:26.13,0:04:29.51,Default,,0,0,0,,[gasps] Oh, sorry, sir.\NI-- I didn't see you there.
+Dialogue: 0,0:04:29.59,0:04:31.76,Default,,0,0,0,,Let me just give you the senior discount.
+Dialogue: 0,0:04:31.84,0:04:34.17,Default,,0,0,0,,That'll be two bits.
+Dialogue: 0,0:04:34.26,0:04:37.30,Default,,0,0,0,,And here's a neck pillow\Nand a glass of warm water,
+Dialogue: 0,0:04:37.38,0:04:39.76,Default,,0,0,0,,in case you get a brain freeze.
+Dialogue: 0,0:04:44.67,0:04:46.42,Default,,0,0,0,,Two bits it is!
+Dialogue: 0,0:04:48.88,0:04:51.09,Default,,0,0,0,,-What?!\N-Max, Echo.
+Dialogue: 0,0:04:51.17,0:04:52.75,Default,,0,0,0,,Don't you see what this means?
+Dialogue: 0,0:04:52.84,0:04:55.72,Default,,0,0,0,,That you'll be cashing out your\Nretirement fund years before it matures?
+Dialogue: 0,0:04:55.80,0:04:58.22,Default,,0,0,0,,No, it means that unlike gym class,
+Dialogue: 0,0:04:58.30,0:04:59.97,Default,,0,0,0,,me giving blood has actually given me
+Dialogue: 0,0:05:00.05,0:05:02.93,Default,,0,0,0,,something I can actually use\Nin real life, actually.
+Dialogue: 0,0:05:03.01,0:05:04.34,Default,,0,0,0,,Senior discounts!
+Dialogue: 0,0:05:04.42,0:05:07.92,Default,,0,0,0,,Which means I'm going to eat my way\Nthrough Dirt's ancient foods
+Dialogue: 0,0:05:08.01,0:05:09.76,Default,,0,0,0,,like a locust on swarming day.
+Dialogue: 0,0:05:09.84,0:05:11.72,Default,,0,0,0,,Let the food tour begin.
+Dialogue: 0,0:05:11.80,0:05:13.93,Default,,0,0,0,,♪ ♪
+Dialogue: 0,0:05:42.59,0:05:46.92,Default,,0,0,0,,Ah, getting out of squat frogs\Nand getting old people discounts--
+Dialogue: 0,0:05:47.01,0:05:49.72,Default,,0,0,0,,is there anything giving blood\Nisn't good for?
+Dialogue: 0,0:05:49.80,0:05:51.72,Default,,0,0,0,,Less talky, more walkie, raisin man.
+Dialogue: 0,0:05:51.80,0:05:54.47,Default,,0,0,0,,Bagel Bunker's senior discounts\Naren't going to discount themselves.
+Dialogue: 0,0:05:55.80,0:05:58.76,Default,,0,0,0,,[panting] You guys?!
+Dialogue: 0,0:05:58.84,0:06:02.67,Default,,0,0,0,,My blood-starved calves. [groans]
+Dialogue: 0,0:06:07.46,0:06:09.04,Default,,0,0,0,,[panting]
+Dialogue: 0,0:06:10.05,0:06:11.47,Default,,0,0,0,,Guys?!
+Dialogue: 0,0:06:11.55,0:06:14.09,Default,,0,0,0,,Excuse me, Mr. Senior.
+Dialogue: 0,0:06:14.17,0:06:15.88,Default,,0,0,0,,Can I help you cross the street
+Dialogue: 0,0:06:15.96,0:06:18.54,Default,,0,0,0,,for my helping the elderly merit badge?
+Dialogue: 0,0:06:18.63,0:06:21.09,Default,,0,0,0,,Oh, um, sure. Thank you.
+Dialogue: 0,0:06:21.17,0:06:23.42,Default,,0,0,0,,He said, yes! Go! Go! Go!
+Dialogue: 0,0:06:23.92,0:06:25.17,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:06:33.05,0:06:38.05,Default,,0,0,0,,Yes! I finally got\Nmy grandpa-gathering badge.
+Dialogue: 0,0:06:38.13,0:06:39.38,Default,,0,0,0,,Wa-hoo!
+Dialogue: 0,0:06:40.76,0:06:42.89,Default,,0,0,0,,No wait, you don't understand!
+Dialogue: 0,0:06:42.96,0:06:46.29,Default,,0,0,0,,This is a mistake.\NI'm not actually… [gasps]
+Dialogue: 0,0:06:50.92,0:06:52.59,Default,,0,0,0,,[James gasps] Slushies?
+Dialogue: 0,0:06:54.88,0:06:55.96,Default,,0,0,0,,Naps?
+Dialogue: 0,0:06:58.88,0:07:01.46,Default,,0,0,0,,[gasps] Soft cheeses?
+Dialogue: 0,0:07:03.92,0:07:06.00,Default,,0,0,0,,Take me away, boys.
+Dialogue: 0,0:07:10.21,0:07:12.54,Default,,0,0,0,,James? Nope.
+Dialogue: 0,0:07:12.63,0:07:15.26,Default,,0,0,0,,James? Nuh-uh.
+Dialogue: 0,0:07:17.76,0:07:19.22,Default,,0,0,0,,James? No!
+Dialogue: 0,0:07:19.30,0:07:20.68,Default,,0,0,0,,My youth!
+Dialogue: 0,0:07:20.76,0:07:22.05,Default,,0,0,0,,[James] Max? Echo?
+Dialogue: 0,0:07:22.13,0:07:24.46,Default,,0,0,0,,-[gasps]\N-[grumbles]
+Dialogue: 0,0:07:25.51,0:07:26.80,Default,,0,0,0,,James!
+Dialogue: 0,0:07:26.88,0:07:28.71,Default,,0,0,0,,[groans] There you are.
+Dialogue: 0,0:07:28.80,0:07:31.38,Default,,0,0,0,,I had to pay a full dollar fifty\Nfor a hot dog.
+Dialogue: 0,0:07:31.46,0:07:33.88,Default,,0,0,0,,What have they done to you?\NYou look relaxed.
+Dialogue: 0,0:07:33.96,0:07:35.21,Default,,0,0,0,,That's not the James that I know.
+Dialogue: 0,0:07:35.30,0:07:37.76,Default,,0,0,0,,Blink normally if you're being held\Nagainst your will!
+Dialogue: 0,0:07:37.84,0:07:38.88,Default,,0,0,0,,I'm fine, Max.
+Dialogue: 0,0:07:38.96,0:07:42.42,Default,,0,0,0,,I'm more than fine.\NI'm retired.
+Dialogue: 0,0:07:42.51,0:07:43.93,Default,,0,0,0,,Retired from what?
+Dialogue: 0,0:07:44.01,0:07:47.34,Default,,0,0,0,,Stupid classes that bring\Nno real value to life,
+Dialogue: 0,0:07:47.42,0:07:49.75,Default,,0,0,0,,unlike my new voice-activated scooter.
+Dialogue: 0,0:07:49.84,0:07:51.55,Default,,0,0,0,,Scooter, tour me.
+Dialogue: 0,0:07:53.63,0:07:57.42,Default,,0,0,0,,In this place, you can forget all about\Ndumb P.E or stats,
+Dialogue: 0,0:07:57.51,0:08:01.47,Default,,0,0,0,,or any other unimportant thing teachers\Nforce you to think are so important.
+Dialogue: 0,0:08:01.55,0:08:03.63,Default,,0,0,0,,Seriously, Max, name a school subject.
+Dialogue: 0,0:08:03.71,0:08:04.75,Default,,0,0,0,,Geometry.
+Dialogue: 0,0:08:04.84,0:08:07.38,Default,,0,0,0,,Pfft! Geome-try-again.
+Dialogue: 0,0:08:07.46,0:08:09.42,Default,,0,0,0,,The only math you got to know here is
+Dialogue: 0,0:08:09.51,0:08:13.34,Default,,0,0,0,,that one Jello plus two Jello\Nis a party, baby.
+Dialogue: 0,0:08:15.84,0:08:18.42,Default,,0,0,0,,Mmm. With added vitamins.
+Dialogue: 0,0:08:18.51,0:08:21.59,Default,,0,0,0,,[PA chimes] Bingo time.
+Dialogue: 0,0:08:21.67,0:08:26.25,Default,,0,0,0,,When it comes to trying new foods,\Nwhat's a bigger discount than free?
+Dialogue: 0,0:08:26.34,0:08:30.42,Default,,0,0,0,,At bingo, we play for obscure candies\Nonly known by the elderly.
+Dialogue: 0,0:08:31.09,0:08:33.38,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:08:39.09,0:08:40.30,Default,,0,0,0,,Oh!
+Dialogue: 0,0:08:45.88,0:08:49.38,Default,,0,0,0,,Alright. Alright, calm down, kids.\NLet's play some bingo.
+Dialogue: 0,0:08:55.09,0:08:56.26,Default,,0,0,0,,[giggles]
+Dialogue: 0,0:08:56.34,0:08:57.63,Default,,0,0,0,,"N," 31.
+Dialogue: 0,0:08:57.71,0:08:59.67,Default,,0,0,0,,Bingo! Give me snacks!
+Dialogue: 0,0:08:59.76,0:09:02.55,Default,,0,0,0,,Impossible, that was just the first ball!
+Dialogue: 0,0:09:02.63,0:09:03.92,Default,,0,0,0,,-Boo!\N-[more jeering]
+Dialogue: 0,0:09:08.84,0:09:10.38,Default,,0,0,0,,Oh!
+Dialogue: 0,0:09:10.46,0:09:14.21,Default,,0,0,0,,All right, let's get back to it.\NThe next number is--
+Dialogue: 0,0:09:14.30,0:09:16.72,Default,,0,0,0,,-Bingo! Bingo! Bingo!\N-Bingo! Bingo! I got bingo!
+Dialogue: 0,0:09:16.80,0:09:18.55,Default,,0,0,0,,[more booing and jeering]
+Dialogue: 0,0:09:21.51,0:09:24.26,Default,,0,0,0,,So, uh, James, now that\Nyou're pretending to be old,
+Dialogue: 0,0:09:24.34,0:09:25.59,Default,,0,0,0,,are you going to live here now?
+Dialogue: 0,0:09:25.67,0:09:28.55,Default,,0,0,0,,Mm-hmm, Max.\NI'm gonna live my best gym-less
+Dialogue: 0,0:09:28.63,0:09:31.71,Default,,0,0,0,,and other unnecessary classes life\Nright here.
+Dialogue: 0,0:09:32.88,0:09:37.38,Default,,0,0,0,,Max? I know that crocodile.\NIt can't be!
+Dialogue: 0,0:09:37.80,0:09:42.09,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:09:43.88,0:09:46.13,Default,,0,0,0,,Those eyes! I know those eyes!
+Dialogue: 0,0:09:51.34,0:09:52.80,Default,,0,0,0,,It is you!
+Dialogue: 0,0:09:52.88,0:09:55.01,Default,,0,0,0,,Sorry, do I know you?
+Dialogue: 0,0:09:55.09,0:09:56.76,Default,,0,0,0,,[sniffing]
+Dialogue: 0,0:09:59.01,0:10:00.51,Default,,0,0,0,,Onion!
+Dialogue: 0,0:10:00.59,0:10:01.59,Default,,0,0,0,,Who?
+Dialogue: 0,0:10:11.01,0:10:13.22,Default,,0,0,0,,[gasping] Smooth Jason!
+Dialogue: 0,0:10:13.30,0:10:14.97,Default,,0,0,0,,[swooning]
+Dialogue: 0,0:10:16.01,0:10:17.05,Default,,0,0,0,,Bingo.
+Dialogue: 0,0:10:17.13,0:10:18.96,Default,,0,0,0,,[elders] Boo!
+Dialogue: 0,0:10:19.05,0:10:20.68,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:10:20.76,0:10:22.89,Default,,0,0,0,,I'm here because of you.
+Dialogue: 0,0:10:22.96,0:10:25.46,Default,,0,0,0,,After you exposed me as a cheater,
+Dialogue: 0,0:10:25.55,0:10:28.01,Default,,0,0,0,,I was shunned by everyone.
+Dialogue: 0,0:10:28.09,0:10:31.67,Default,,0,0,0,,No place to go, no onion to cry on.
+Dialogue: 0,0:10:31.76,0:10:35.72,Default,,0,0,0,,But like you, I discovered a\Nnew identity for myself
+Dialogue: 0,0:10:35.80,0:10:37.01,Default,,0,0,0,,through giving blood!
+Dialogue: 0,0:10:38.01,0:10:39.26,Default,,0,0,0,,I became…
+Dialogue: 0,0:10:41.21,0:10:42.46,Default,,0,0,0,,Wrinkly Jason!
+Dialogue: 0,0:10:42.55,0:10:45.30,Default,,0,0,0,,And I found a new stage to shine on,
+Dialogue: 0,0:10:45.38,0:10:48.01,Default,,0,0,0,,and now it's payback time.
+Dialogue: 0,0:10:48.09,0:10:52.38,Default,,0,0,0,,You've ruined my life once,\Nso now I'm gonna ruin yours!
+Dialogue: 0,0:10:52.46,0:10:55.21,Default,,0,0,0,,Once the blood bank hears\Nyou're abusing their system,
+Dialogue: 0,0:10:55.30,0:10:56.84,Default,,0,0,0,,you'll be banned from donating!
+Dialogue: 0,0:10:56.92,0:11:00.42,Default,,0,0,0,,-No!\N-And that means no more looking old.
+Dialogue: 0,0:11:00.51,0:11:03.97,Default,,0,0,0,,Revenge will be mine! [grunts]
+Dialogue: 0,0:11:06.59,0:11:09.01,Default,,0,0,0,,If you tattle on me, I'll tattle on you.
+Dialogue: 0,0:11:09.09,0:11:12.42,Default,,0,0,0,,Not if I break those wrinkly baby legs!
+Dialogue: 0,0:11:12.51,0:11:14.26,Default,,0,0,0,,[scoffs] One against three.
+Dialogue: 0,0:11:14.34,0:11:17.38,Default,,0,0,0,,I don't do math anymore,\Nbut I like those odds.
+Dialogue: 0,0:11:23.88,0:11:26.84,Default,,0,0,0,,Visiting hours are officially over.
+Dialogue: 0,0:11:26.92,0:11:31.00,Default,,0,0,0,,All you youngins, get out!
+Dialogue: 0,0:11:31.09,0:11:32.55,Default,,0,0,0,,-Well, bye, James!\N-Bingo! Bingo! Bingo! Bingo!
+Dialogue: 0,0:11:32.63,0:11:33.96,Default,,0,0,0,,[elders booing and jeering]
+Dialogue: 0,0:11:36.17,0:11:38.05,Default,,0,0,0,,[sniffs and chuckles]
+Dialogue: 0,0:11:41.13,0:11:44.84,Default,,0,0,0,,[orderly on PA] Residents can now either\Nenjoy outside time
+Dialogue: 0,0:11:44.92,0:11:46.88,Default,,0,0,0,,while the impending fight ensues,
+Dialogue: 0,0:11:46.96,0:11:50.09,Default,,0,0,0,,or stay and place their bets!
+Dialogue: 0,0:11:50.17,0:11:54.05,Default,,0,0,0,,I'll put twelve gum drops\Non the deflated balloon!
+Dialogue: 0,0:11:54.96,0:11:56.34,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:11:57.17,0:11:58.46,Default,,0,0,0,,[screams]
+Dialogue: 0,0:11:58.55,0:12:00.22,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:01.17,0:12:02.42,Default,,0,0,0,,[groans]
+Dialogue: 0,0:12:03.38,0:12:05.09,Default,,0,0,0,,[groans]
+Dialogue: 0,0:12:05.17,0:12:06.92,Default,,0,0,0,,[grunting and whimpering]
+Dialogue: 0,0:12:10.13,0:12:11.67,Default,,0,0,0,,[yells and groans]
+Dialogue: 0,0:12:13.01,0:12:14.68,Default,,0,0,0,,[panting and straining]
+Dialogue: 0,0:12:29.21,0:12:31.42,Default,,0,0,0,,Oh, no, we gotta help James!
+Dialogue: 0,0:12:31.51,0:12:33.30,Default,,0,0,0,,He's not a lover or a fighter.
+Dialogue: 0,0:12:33.38,0:12:35.17,Default,,0,0,0,,Eh, I'm sure they'll work it out.
+Dialogue: 0,0:12:35.26,0:12:38.34,Default,,0,0,0,,Okay, who has ungrateful grandchildren
+Dialogue: 0,0:12:38.42,0:12:40.80,Default,,0,0,0,,and wants to be treated respectfully\Nfor the day?
+Dialogue: 0,0:12:41.59,0:12:43.76,Default,,0,0,0,,Great. Gumdrop a minute. Who's first?
+Dialogue: 0,0:12:47.92,0:12:49.25,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:53.92,0:12:54.88,Default,,0,0,0,,[cracking]
+Dialogue: 0,0:12:55.67,0:12:56.71,Default,,0,0,0,,My back!
+Dialogue: 0,0:13:01.51,0:13:03.59,Default,,0,0,0,,-[chuckling]\N-[whimpering]
+Dialogue: 0,0:13:11.05,0:13:12.43,Default,,0,0,0,,[muffled grumbling]
+Dialogue: 0,0:13:21.05,0:13:22.76,Default,,0,0,0,,[grunting and gasping]
+Dialogue: 0,0:13:22.84,0:13:27.01,Default,,0,0,0,,Smooth… Wrinkly… It's over, Jason.
+Dialogue: 0,0:13:29.96,0:13:32.92,Default,,0,0,0,,[chuckles] Looks like you have a choice.
+Dialogue: 0,0:13:33.01,0:13:37.68,Default,,0,0,0,,You can choose to turn me in\Nor you can save those prunes.
+Dialogue: 0,0:13:38.71,0:13:40.13,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:13:40.21,0:13:43.92,Default,,0,0,0,,Just remember, only a youngin'\Ncan save them in time.
+Dialogue: 0,0:13:44.01,0:13:48.18,Default,,0,0,0,,Save them, and they'll know\Nwho you really are. [evil laughs]
+Dialogue: 0,0:13:48.26,0:13:49.14,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:13:57.42,0:13:59.09,Default,,0,0,0,,[groaning] Help! Oh, dear.
+Dialogue: 0,0:14:05.26,0:14:07.05,Default,,0,0,0,,[straining]
+Dialogue: 0,0:14:07.13,0:14:08.84,Default,,0,0,0,,-[Coach] Squats!\N-[gasps]
+Dialogue: 0,0:14:08.92,0:14:13.96,Default,,0,0,0,,Squats transform your legs,\Nyour glutes, and your life!
+Dialogue: 0,0:14:19.67,0:14:21.17,Default,,0,0,0,,Live!
+Dialogue: 0,0:14:21.59,0:14:22.80,Default,,0,0,0,,Laugh!
+Dialogue: 0,0:14:24.17,0:14:25.84,Default,,0,0,0,,Squat!
+Dialogue: 0,0:14:30.13,0:14:33.21,Default,,0,0,0,,Senior impostor! Senior impostor!
+Dialogue: 0,0:14:33.30,0:14:36.84,Default,,0,0,0,,Senior impostor! Senior impostor!
+Dialogue: 0,0:14:36.92,0:14:38.38,Default,,0,0,0,,I don't know what he's talking about!
+Dialogue: 0,0:14:38.46,0:14:40.54,Default,,0,0,0,,I'm old-- I remember DVDs!
+Dialogue: 0,0:14:40.63,0:14:41.88,Default,,0,0,0,,Save it, kid!
+Dialogue: 0,0:14:41.96,0:14:45.67,Default,,0,0,0,,No real senior could frog squat\Na bingo cage.
+Dialogue: 0,0:14:45.76,0:14:47.01,Default,,0,0,0,,Uh-huh!
+Dialogue: 0,0:14:47.09,0:14:49.13,Default,,0,0,0,,But I love it here!\NCan I at least visit?
+Dialogue: 0,0:14:49.21,0:14:50.54,Default,,0,0,0,,What about on Soup Sundays?
+Dialogue: 0,0:14:50.63,0:14:51.71,Default,,0,0,0,,Fiber Fridays?
+Dialogue: 0,0:14:51.80,0:14:54.18,Default,,0,0,0,,Please, don't make me go back to school!
+Dialogue: 0,0:14:54.26,0:14:57.22,Default,,0,0,0,,[evil laughing]
+Dialogue: 0,0:14:59.17,0:15:00.92,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:15:01.59,0:15:04.38,Default,,0,0,0,,And great, I'm young again.
+Dialogue: 0,0:15:04.63,0:15:07.92,Default,,0,0,0,,But I guess I did find\Na real-life value in squat frogs.
+Dialogue: 0,0:15:08.01,0:15:10.55,Default,,0,0,0,,Well, at least you know how\Nto gym class now.
+Dialogue: 0,0:15:10.63,0:15:13.21,Default,,0,0,0,,All right, class, big news!
+Dialogue: 0,0:15:13.30,0:15:15.72,Default,,0,0,0,,Doctor Squats has a new prescription.
+Dialogue: 0,0:15:15.80,0:15:16.88,Default,,0,0,0,,Squats are out,
+Dialogue: 0,0:15:16.96,0:15:20.29,Default,,0,0,0,,and push-ups are in!
+Dialogue: 0,0:15:20.88,0:15:23.88,Default,,0,0,0,,Push-ups? How will push-ups\Never help me in life?
+Dialogue: 0,0:15:23.96,0:15:25.04,Default,,0,0,0,,Will push-ups help me--
+Dialogue: 0,0:15:25.13,0:15:26.88,Default,,0,0,0,,No flashbacks!
+Dialogue: 0,0:15:26.96,0:15:29.17,Default,,0,0,0,,Push-ups, now!
+Dialogue: 0,0:15:29.26,0:15:30.22,Default,,0,0,0,,[straining]
+Dialogue: 0,0:15:30.30,0:15:32.63,Default,,0,0,0,,Oh, that looks hard.
+Dialogue: 0,0:15:35.01,0:15:36.18,Default,,0,0,0,,-[cracks]\N-Ow!
+Dialogue: 0,0:15:36.26,0:15:39.84,Default,,0,0,0,,Hey, do you still have that neck pillow?
+Dialogue: 0,0:15:41.21,0:15:42.84,Default,,0,0,0,,[panting and groaning]
+Dialogue: 0,0:15:44.09,0:15:46.17,Default,,0,0,0,,[ending theme music plays]
+Dialogue: 0,0:16:12.55,0:16:13.55,Default,,0,0,0,,[James] My back!
